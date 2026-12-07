@@ -2,8 +2,8 @@
 execute as @e[tag=mace.start_point] at @s positioned ~ ~-1 ~ run function mace:wave/timer
 
 # Set back the block:
-execute as @e[tag=mace.true_final_point] at @s if entity @n[type=falling_block,tag=mace.blank,distance=..0.25] run function mace:wave/set_back with entity @n[type=falling_block,tag=mace.blank,distance=..0.25] BlockState
-execute as @e[type=item,tag=mace.ride,nbt={OnGround:1b}] at @s unless block ~ ~-0.01 ~ air run function mace:wave/set_back with entity @n[type=falling_block,tag=mace.blank] BlockState
+execute as @e[tag=mace.true_final_point] at @s if entity @n[type=falling_block,tag=mace.blank,distance=..0.25] run function mace:wave/set_back with entity @n[type=falling_block,tag=mace.blank,distance=..0.25]
+execute as @e[type=item,tag=mace.ride,nbt={OnGround:1b}] at @s unless block ~ ~-0.01 ~ air run function mace:wave/set_back with entity @n[type=falling_block,tag=mace.blank]
 
 # Kill armor stands if they didn't die properly:
 execute as @e[tag=mace.true_final_point] at @s run function mace:wave/kill

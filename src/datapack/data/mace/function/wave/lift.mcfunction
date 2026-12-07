@@ -1,6 +1,6 @@
 # Test 1:
 # say lift
-# $say $(Name)
+# $say $(id)
 
 # Reset:
 data remove storage mace:temp values
